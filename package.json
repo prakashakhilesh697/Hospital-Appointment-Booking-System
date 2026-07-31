@@ -1,0 +1,25 @@
+{
+  "name": "hospital-booking",
+  "version": "1.0.0",
+  "description": "A full-stack hospital appointment booking system built with **Node.js**, **Express**, **EJS**, and **SQLite**.",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "body-parser": "^2.2.2",
+    "connect-flash": "^0.1.1",
+    "connect-sqlite3": "^0.9.16",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "ejs": "^6.0.1",
+    "express": "^5.2.1",
+    "express-session": "^1.19.0",
+    "method-override": "^3.0.0",
+    "sqlite3": "^5.1.7"
+  }
+}
